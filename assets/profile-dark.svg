@@ -1,27 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" role="img" aria-labelledby="title desc">
-  <title id="title">Ben Cassie — useful tools, checkable claims.</title>
-  <desc id="desc">Apps, demos and machine-checked mathematics, illustrated by a receipt and connected replicas.</desc>
-  <rect width="1120" height="244" rx="12" fill="#101923"/>
-  <path d="M0 243.5H1120" stroke="#2a3d48"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="38" y="45" font-size="16" letter-spacing="2.3" fill="#a8b9c6">BEN CASSIE / VELVETMONKEY</text>
-    <text x="35" y="110" font-size="46" font-weight="700" letter-spacing="-1.8" fill="#edf4f5">Useful tools.</text>
-    <text x="35" y="164" font-size="46" font-weight="700" letter-spacing="-1.8" fill="#88e1c3">Checkable claims.</text>
-    <text x="38" y="207" font-size="19" fill="#b5c4cd">Apps, demos &amp; machine-checked mathematics.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" aria-labelledby="title desc">
+  <title id="title">Ben Cassie : Rules decide, models explain. Nothing silently overwrites a conflict.</title>
+  <desc id="desc">Architectural schematic showing three independent sources meeting: two converge, one disagrees inside a marked conflict frame, a single vertical rule decides and issues a receipt, and the conflicting source remains visibly preserved.</desc>
+  <rect width="1280" height="320" rx="12" fill="#151719"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="11.5" fill="none" stroke="#2C3136"/>
+
+  <!-- Left column: title block -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="68" font-size="30" font-weight="600" letter-spacing="2.2" fill="#9CA4A8">BEN CASSIE / VELVETMONKEY</text>
+    <text x="54" y="140" font-size="35" font-weight="700" letter-spacing="-0.8" fill="#F1F1EE">Rules decide, models explain.</text>
+    <text x="54" y="192" font-size="35" font-weight="700" letter-spacing="-0.8" fill="#63C7AD">Nothing silently overwrites a conflict.</text>
+    <path d="M56 224 H116" stroke="#393F45" stroke-width="1.5"/>
+    <text x="56" y="256" font-size="30" font-weight="400" letter-spacing="-0.1" fill="#9CA4A8"><tspan x="56">Deterministic systems · AI approval gates</tspan><tspan x="56" dy="38">Lean 4 proofs</tspan></text>
   </g>
-  <g transform="translate(750 35)">
-    <path d="M34 145L137 48L264 129" fill="none" stroke="#37586a" stroke-width="2"/>
-    <path d="M34 145L264 129" stroke="#37586a" stroke-width="2" stroke-dasharray="4 6"/>
-    <g fill="#17392f" stroke="#88e1c3" stroke-width="2">
-      <circle cx="137" cy="48" r="25"/>
-      <circle cx="264" cy="129" r="25"/>
+
+  <!-- Vertical drafting divider -->
+  <path d="M792 40 V280 M788 40 H796 M788 280 H796" stroke="#2C3136" stroke-width="1"/>
+
+  <!-- Right column: architectural thesis elevation -->
+  <g fill="none">
+    <!-- Quiet datum reference grid -->
+    <path d="M848 48 V272 M956 48 V272 M1218 48 V272" stroke="#2C3136" stroke-width="1" stroke-dasharray="2 4"/>
+    <path d="M834 118 H1228 M834 208 H1228" stroke="#2C3136" stroke-width="1"/>
+
+    <!-- Independent sources entering from the left -->
+    <g stroke="#7EA5C4" stroke-width="2.25">
+      <path d="M834 88 H912 V118 H1104"/>
+      <path d="M834 148 H912 V118"/>
+      <path d="M834 208 H956"/>
+      <circle cx="848" cy="88" r="5.5" fill="#151719"/>
+      <circle cx="848" cy="148" r="5.5" fill="#151719"/>
+      <circle cx="848" cy="208" r="5.5" fill="#151719"/>
     </g>
-    <g fill="#88e1c3"><circle cx="137" cy="48" r="5"/><circle cx="264" cy="129" r="5"/></g>
-    <g transform="rotate(-5 34 128)">
-      <rect x="-6" y="78" width="86" height="105" rx="5" fill="#25313a" stroke="#59636a"/>
-      <path d="M-1 80H75" stroke="#f1ac87" stroke-width="4"/>
-      <path d="M10 102H54M10 114H62M10 126H41" stroke="#94a8b2" stroke-width="3"/>
-      <path d="M13 153L21 161L37 143" fill="none" stroke="#f1ac87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+    <circle cx="912" cy="118" r="4.5" fill="#7EA5C4"/>
+
+    <!-- Marked conflict chamber: disagreement measured and kept visible -->
+    <rect x="956" y="88" width="96" height="150" rx="2" fill="#E38D68" fill-opacity="0.11" stroke="#E38D68" stroke-width="1.25" stroke-dasharray="4 4"/>
+    <path d="M956 98 V88 H966 M1042 88 H1052 V98 M956 228 V238 H966 M1042 238 H1052 V228" stroke="#E38D68" stroke-width="2"/>
+    <path d="M956 208 H1104" stroke="#E38D68" stroke-width="2.25"/>
+    <circle cx="1004" cy="118" r="5" fill="#7EA5C4"/>
+    <circle cx="1004" cy="208" r="5" fill="#E38D68"/>
+    <!-- Architectural discrepancy caliper -->
+    <path d="M1004 128 V198 M996 128 H1012 M996 198 H1012" stroke="#E38D68" stroke-width="1.75"/>
+    <polygon points="1004,154 1013,163 1004,172 995,163" fill="#151719" stroke="#E38D68" stroke-width="2"/>
+    <circle cx="1004" cy="163" r="2" fill="#E38D68"/>
+
+    <!-- Output traces drawn before gate markers for clean junctions -->
+    <path d="M1104 118 H1162" stroke="#63C7AD" stroke-width="3"/>
+    <path d="M1104 208 H1162" stroke="#E38D68" stroke-width="2" stroke-dasharray="5 4"/>
+
+    <!-- Single vertical rule axis decides -->
+    <path d="M1104 52 V268" stroke="#63C7AD" stroke-width="3"/>
+    <path d="M1096 52 H1112 M1096 268 H1112" stroke="#63C7AD" stroke-width="1.5"/>
+    <rect x="1092" y="104" width="24" height="28" rx="3" fill="#151719" stroke="#63C7AD" stroke-width="2.25"/>
+    <circle cx="1104" cy="118" r="5" fill="#63C7AD"/>
+    <!-- Dissent passes rule axis un-erased -->
+    <circle cx="1104" cy="208" r="6.5" fill="#151719" stroke="#E38D68" stroke-width="2"/>
+
+    <!-- Decided receipt plate -->
+    <rect x="1162" y="96" width="56" height="44" rx="4" fill="#63C7AD" fill-opacity="0.12" stroke="#63C7AD" stroke-width="2"/>
+    <path d="M1170 105 H1210" stroke="#63C7AD" stroke-width="2"/>
+    <path d="M1174 124 L1181 131 L1194 117" stroke="#63C7AD" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1200 120 H1209 M1200 128 H1206" stroke="#63C7AD" stroke-width="1.75"/>
+
+    <!-- Preserved conflict record plate -->
+    <rect x="1162" y="188" width="56" height="40" rx="4" fill="#E38D68" fill-opacity="0.11" stroke="#E38D68" stroke-width="1.75"/>
+    <path d="M1173 201 H1195" stroke="#7EA5C4" stroke-width="2.25"/>
+    <path d="M1173 215 H1195" stroke="#E38D68" stroke-width="2.25"/>
+    <polygon points="1205,202 1211,208 1205,214 1199,208" fill="#E38D68"/>
   </g>
 </svg>
