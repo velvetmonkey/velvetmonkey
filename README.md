@@ -8,7 +8,7 @@
 
 A home for my personal projects and research: deterministic systems, approval gates and Lean 4 proofs.
 
-**[Entity Desk](#entity-desk) · [Seal](#seal) · [Writing](#writing) · [Research foundation](#research-foundation) · [What checked means](#what-checked-means)**
+**[Entity Desk](#entity-desk) · [Seal](#seal) · [Research foundation](#research-foundation) · [What checked means](#what-checked-means)**
 
 ## Entity Desk
 
@@ -27,15 +27,6 @@ It is a local MCP approval gate for Claude Code. Protected tool calls pause for 
 
 - **[Docs and install](https://velvetmonkey.github.io/seal/start/install/)** · [Source](https://github.com/velvetmonkey/seal) · [Receipt checker (browser)](https://velvetmonkey.github.io/seal-check/) · [Assurance kit (CLI)](https://github.com/velvetmonkey/seal-assurance-kit)
 - **Related tools:** [collision-check](https://github.com/velvetmonkey/collision-check) tests whether an observed field set suffices to justify a claim within a declared finite or sampled space; [Roundtable](https://github.com/velvetmonkey/roundtable) coordinates AI coding CLIs behind a local MCP server.
-
-## Writing
-
-Writing is the main place where the architecture and evidence come together. Four essays are planned (not yet published; links will be added here as each appears):
-
-1. *Every Receipt Was Honest* (planned)
-2. *Weeks in 2018, Fifteen Minutes in 2026* (planned)
-3. *Rules Decide, Models Explain* (planned)
-4. *Same Lattice, Different Domain* (planned)
 
 ## Research foundation
 
