@@ -12,12 +12,7 @@ A home for my personal projects and research: deterministic systems, approval ga
 
 ## Entity Desk
 
-Entity Desk is a current project, built around one rule: deterministic software finds conflicts, and a model only explains them.
-
-- **Stack and sources:** C#/.NET over public open data (GLEIF, SEC EDGAR and Wikidata).
-- **Method:** A deterministic reconciliation pass compares records and highlights disagreements between sources. A language model explains each disagreement in plain terms. Nothing silently overwrites a conflict.
-- **First feature:** Deal Watch.
-- **Status:** Private repository, not yet public. Repository link, architecture notes and a Deal Watch walkthrough will occupy this slot once the project is published.
+Entity Desk is a current private project. The repository, architecture notes and a Deal Watch walkthrough will go here once it is public.
 
 ## Seal
 
