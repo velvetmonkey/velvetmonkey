@@ -1,10 +1,14 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+  <img alt="Ben Cassie: Rules decide, models explain. Nothing silently overwrites a conflict." src="assets/profile-light.svg" width="100%">
+</picture>
+
 <div align="center">
 
-# Ben Cassie
+**Rules decide, models explain. Nothing silently overwrites a conflict.**
 
-**Claims need receipts.**
-
-*Formal verification, AI research, and a healthy allergy to overclaiming.*
+A home for my personal projects and research: deterministic systems, approval gates and Lean 4 proofs.
 
 [![Seal](https://img.shields.io/badge/Seal-approval%20gate-1a1a1a?style=flat-square)](https://velvetmonkey.github.io/seal/)
 [![SafeMesh](https://img.shields.io/badge/SafeMesh-CRDTs%20in%20Lean-b1420a?style=flat-square)](https://velvetmonkey.github.io/safemesh/)
@@ -12,92 +16,40 @@
 
 </div>
 
-Architect (ESG data platforms, API architecture) working at the seam of **formal
-verification** and **AI research**. I build verified tools for AI agents and a
-machine-checked Lean 4 proof corpus. If it is claimed here, it is proved, tested,
-or it says plainly what is trusted.
+**[Entity Desk](#entity-desk) · [Seal](#seal) · [Research foundation](#research-foundation) · [What checked means](#what-checked-means)**
 
----
+## Entity Desk
 
-## Verified tools for AI agents
+Entity Desk is a current project, built around one rule: deterministic software finds conflicts, and a model only explains them.
 
-| Project | Links | What it is |
-|---|---|---|
-| **Seal** | [Repo](https://github.com/velvetmonkey/seal) · [Docs](https://velvetmonkey.github.io/seal/) · [Check a receipt](https://github.com/velvetmonkey/seal-check) · [Assurance kit](https://github.com/velvetmonkey/seal-assurance-kit) | A local MCP approval gate for Claude Code: exact-call prompts, at-most-once approval, drift refusal, and signed decision receipts. Seal is a gate, not a sandbox. |
-| **SafeMesh** | [Repo](https://github.com/velvetmonkey/safemesh) · [Docs](https://velvetmonkey.github.io/safemesh/) | Lean 4 proofs behind five CRDTs (G-Set, G-Counter, PN-Counter, OR-Set, RGA/Text) in `no_std` Rust, with C ABI, WASM/TypeScript and Python surfaces. You bring the transport. |
+- **Stack and sources:** C#/.NET over public open data (GLEIF, SEC EDGAR and Wikidata).
+- **Method:** A deterministic reconciliation pass compares records and highlights disagreements between sources. A language model explains each disagreement in plain terms. Nothing silently overwrites a conflict.
+- **First feature:** Deal Watch.
+- **Status:** Private repository, not yet public. Repository link, architecture notes and a Deal Watch walkthrough will occupy this slot once the project is published.
 
----
+## Seal
 
-## The Lean 4 proof corpus
+Seal is the first shipped instance of the same thesis: deterministic rules enforce the boundary, with signed decision receipts when the receipt directory is writable.
 
-A cited, importable library of machine-checked mathematics spanning the spine of
-modern AI: optimisation, dynamical systems, learning theory. Most repos are
-zero-`sorry`; each states its axioms and any documented gaps.
+It is a local MCP approval gate for Claude Code. Protected tool calls pause for exact-call inspection, run at most once after approval, refuse calls that drift from what was approved and write signed decision receipts when the receipt directory is writable. Seal is a gate, not a sandbox. Checking a receipt does not establish that the recorded tool effect happened.
 
-**Live landing page: [https://velvetmonkey.github.io/lean/](https://velvetmonkey.github.io/lean/)** **This page is the
-index. Start here rather than hunting the individual repos.**
+- **[Docs and install](https://velvetmonkey.github.io/seal/start/install/)** · [Source](https://github.com/velvetmonkey/seal) · [Receipt checker (browser)](https://velvetmonkey.github.io/seal-check/) · [Assurance kit (CLI)](https://github.com/velvetmonkey/seal-assurance-kit)
+- **Related tools:** [collision-check](https://github.com/velvetmonkey/collision-check) tests whether an observed field set suffices to justify a claim within a declared finite or sampled space; [Roundtable](https://github.com/velvetmonkey/roundtable) coordinates AI coding CLIs behind a local MCP server.
 
-### Convex optimisation and gradient methods
-| Repo | Result |
-|---|---|
-| [gradient-descent-lean](https://github.com/velvetmonkey/gradient-descent-lean) | GD convergence for smooth convex optimisation. 17 theorems, zero sorry. |
-| [nesterov-lean](https://github.com/velvetmonkey/nesterov-lean) | Nesterov accelerated gradient descent. |
-| [heavy-ball-lean](https://github.com/velvetmonkey/heavy-ball-lean) | Polyak heavy-ball convergence. |
-| [proximal-gd-lean](https://github.com/velvetmonkey/proximal-gd-lean) | Proximal gradient descent for composite objectives. |
-| [projected-gd-lean](https://github.com/velvetmonkey/projected-gd-lean) | Projected gradient descent convergence. |
-| [subgradient-lean](https://github.com/velvetmonkey/subgradient-lean) | Subgradient method for nonsmooth convex objectives. |
-| [mirror-descent-lean](https://github.com/velvetmonkey/mirror-descent-lean) | Mirror descent with Bregman divergence. |
-| [frank-wolfe-lean](https://github.com/velvetmonkey/frank-wolfe-lean) | Frank-Wolfe (conditional gradient). |
-| [coordinate-descent-lean](https://github.com/velvetmonkey/coordinate-descent-lean) | Cyclic coordinate descent convergence. |
-| [admm-lean](https://github.com/velvetmonkey/admm-lean) | ADMM convergence, primal/dual residuals. |
-| [newton-lean](https://github.com/velvetmonkey/newton-lean) | Newton's method quadratic convergence. |
-| [sgd-lean](https://github.com/velvetmonkey/sgd-lean) | Stochastic gradient descent convergence. |
+## Research foundation
 
-### Learning theory and online learning
-| Repo | Result |
-|---|---|
-| [pac-learning-lean](https://github.com/velvetmonkey/pac-learning-lean) | PAC learning bounds, Hoeffding inequality. |
-| [online-learning-lean](https://github.com/velvetmonkey/online-learning-lean) | FTRL regret bounds for online convex optimisation. |
-| [replicator-lean](https://github.com/velvetmonkey/replicator-lean) | Replicator dynamics on the standard simplex. |
+Lean 4 proofs state their model, axiom footprint and non-claims.
+[SafeMesh](https://github.com/velvetmonkey/safemesh) connects Rust CRDTs to Lean convergence proofs through differential tests; bindings and wire encoding remain tested engineering.
+I co-authored [*Observers Are All You Need*](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/observers_are_all_you_need.pdf) and contributed Lean proofs of stated propositions, not OPH's wider claims.
+My related paper is [*Barrier asymmetry in self-modelling gradient flow: a witness-corrected free energy*](https://doi.org/10.5281/zenodo.20179565).
+[Witness Lab](https://github.com/velvetmonkey/witness-lab) and [Reasoning compiler](https://github.com/velvetmonkey/reasoning-compiler) test claims with explicit failure cases.
 
-### Dynamical systems and stability
-| Repo | Result |
-|---|---|
-| [kuramoto-lean](https://github.com/velvetmonkey/kuramoto-lean) | Finite-N Kuramoto synchronisation. |
-| [lyapunov-odes-lean](https://github.com/velvetmonkey/lyapunov-odes-lean) | Lyapunov stability for autonomous ODEs. |
-| [lasalle-lean](https://github.com/velvetmonkey/lasalle-lean) | LaSalle's invariance principle. |
-| [barbalat-lean](https://github.com/velvetmonkey/barbalat-lean) | Barbalat's lemma and the Lyapunov-Barbalat route. |
-| [contraction-lean](https://github.com/velvetmonkey/contraction-lean) | Contraction theory, Banach fixed point. |
-| [lotka-volterra-lean](https://github.com/velvetmonkey/lotka-volterra-lean) | Lotka-Volterra predator-prey dynamics. |
-| [langevin-lean](https://github.com/velvetmonkey/langevin-lean) | Bounded-noise Langevin dynamics. |
+[Lean 4 proof corpus index](https://velvetmonkey.github.io/lean/)
 
-### Distributed systems and consensus
-| Repo | Result |
-|---|---|
-| [crdt-lean](https://github.com/velvetmonkey/crdt-lean) | State-based CRDT convergence (AP): Strong Eventual Consistency, conditional liveness under fairness, concrete instances. |
-| [consensus-lean](https://github.com/velvetmonkey/consensus-lean) | Quorum-based consensus safety (CP): quorum intersection implies agreement, at most one value ever chosen. |
+## What checked means
 
-### Neural and associative memory
-| Repo | Result |
-|---|---|
-| [hopfield-lean](https://github.com/velvetmonkey/hopfield-lean) | Hopfield network energy descent. |
-| [modern-hopfield-lean](https://github.com/velvetmonkey/modern-hopfield-lean) | Modern Hopfield network energy descent. |
-| [attention-lean](https://github.com/velvetmonkey/attention-lean) | Hard-attention expressivity (Mathlib). |
+**Claims need receipts.** Lean proofs apply only to their stated models and axiom footprints. Differential tests, finite conformance checks, numerical demos and deployed software each carry a different scope. Non-guarantees stay visible alongside the claims.
 
-### Linear algebra and logic
-| Repo | Result |
-|---|---|
-| [schur-complement-lean](https://github.com/velvetmonkey/schur-complement-lean) | Schur complement nonsingular-inverse API and block matrices. |
-| [trace-logic-lean](https://github.com/velvetmonkey/trace-logic-lean) | Hoffman trace logic formalisation. |
+For the shipped tools, start with [Seal's guarantees and non-guarantees](https://github.com/velvetmonkey/seal#guarantees-and-non-guarantees) and [SafeMesh's proof boundary](https://velvetmonkey.github.io/safemesh/proof/).
 
-### Physics
-| Repo | Result |
-|---|---|
-| [hamiltonian-lean](https://github.com/velvetmonkey/hamiltonian-lean) | Hamiltonian mechanics and Liouville's theorem. |
-| [observer-patch-holography](https://github.com/velvetmonkey/observer-patch-holography) | OPH: finite observer-patch reconstruction (active research). |
-
----
-
-Built in the open. When a repo says zero `sorry`, it means zero `sorry`.
-
-📫 [linktr.ee/thevelvetmonke](https://linktr.ee/thevelvetmonke) · [@thevelvetmonke](https://x.com/thevelvetmonke)
+[Website](https://velvetmonkey.github.io/) · [ORCID](https://orcid.org/0009-0004-1899-7627) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier:%220009-0004-1899-7627%22)
