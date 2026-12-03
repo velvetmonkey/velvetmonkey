@@ -4,9 +4,17 @@
   <img alt="Ben Cassie: Rules decide, models explain. Nothing silently overwrites a conflict." src="assets/profile-light.svg" width="100%">
 </picture>
 
+<div align="center">
+
 **Rules decide, models explain. Nothing silently overwrites a conflict.**
 
 A home for my personal projects and research: deterministic systems, approval gates and Lean 4 proofs.
+
+[![Seal](https://img.shields.io/badge/Seal-approval%20gate-1a1a1a?style=flat-square)](https://velvetmonkey.github.io/seal/)
+[![SafeMesh](https://img.shields.io/badge/SafeMesh-CRDTs%20in%20Lean-b1420a?style=flat-square)](https://velvetmonkey.github.io/safemesh/)
+[![Lean 4 proof corpus](https://img.shields.io/badge/Lean%204-proof%20corpus-2f6ea3?style=flat-square)](https://velvetmonkey.github.io/lean/)
+
+</div>
 
 **[Entity Desk](#entity-desk) · [Seal](#seal) · [Research foundation](#research-foundation) · [What checked means](#what-checked-means)**
 
